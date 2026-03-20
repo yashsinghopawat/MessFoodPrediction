@@ -1,0 +1,8 @@
+day,is_special,has_paneer,has_dal,has_fry,has_sweet,rating
+Mon,0,0,1,0,0,2
+Tue,0,0,1,1,0,3
+Wed,0,1,0,1,0,4
+Thu,0,0,1,0,0,2
+Fri,0,1,1,1,1,5
+Sat,0,0,1,1,0,3
+Sun,1,1,0,1,1,4
